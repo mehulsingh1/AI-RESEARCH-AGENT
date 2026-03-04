@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-dotenv
+groq
+tavily-python
+langgraph
+xhtml2pdf
+markdown
